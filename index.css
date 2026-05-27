@@ -1,0 +1,57 @@
+body {
+
+    background-color: #F5F7FA;
+
+    font-family: Arial;
+
+}
+
+.color-menu {
+
+    background-color: #1B365D;
+
+}
+
+.inicio {
+
+    background-color: #4A90E2;
+
+    padding: 100px;
+
+}
+
+h1 {
+
+    font-size: 50px;
+
+}
+
+h2 {
+
+    color: #1B365D;
+
+    margin-bottom: 20px;
+
+}
+
+table {
+
+    background-color: white;
+
+}
+
+.footer {
+
+    background-color: #1B365D;
+
+}
+
+@media(max-width:768px) {
+
+    h1 {
+
+        font-size: 30px;
+
+    }
+
+}
